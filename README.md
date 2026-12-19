@@ -1,0 +1,1 @@
+This is a simple machine learning project to improve my skills
